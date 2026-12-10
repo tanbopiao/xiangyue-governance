@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+xiangyue_mcp_server.py
+tests/test_governance.py
+xiangyue_governance/__init__.py
+xiangyue_governance/covenant.py
+xiangyue_governance/governance.py
+xiangyue_governance.egg-info/PKG-INFO
+xiangyue_governance.egg-info/SOURCES.txt
+xiangyue_governance.egg-info/dependency_links.txt
+xiangyue_governance.egg-info/entry_points.txt
+xiangyue_governance.egg-info/requires.txt
+xiangyue_governance.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+[console_scripts]
+xiangyue-mcp-server = xiangyue_mcp_server:main

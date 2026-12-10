@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xiangyue-governance"
-version = "0.1.0"
+version = "0.1.1"
 description = "乡约 · 群体自治治理：共享资源上的监督、边界、制裁与裁决（收编 arXiv:2612.07908）"
 readme = "README.md"
 requires-python = ">=3.9"

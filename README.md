@@ -1,3 +1,5 @@
+mcp-name: io.github.tanbopiao/xiangyue-governance
+
 # 乡约 · 群体自治治理（xiangyue-governance）
 
 共享资源上的智能体群体治理标准件：监督（纠察）、执行边界（约籍）、制裁（罚格）、裁决（公议），四机制齐备方可自治止乱。纯 Python 标准库，零第三方依赖。
