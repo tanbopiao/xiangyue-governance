@@ -2,6 +2,7 @@ mcp-name: io.github.tanbopiao/xiangyue-governance
 
 # 乡约 · 群体自治治理（xiangyue-governance）
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 共享资源上的智能体群体治理标准件：监督（纠察）、执行边界（约籍）、制裁（罚格）、裁决（公议），四机制齐备方可自治止乱。纯 Python 标准库，零第三方依赖。
 
 ## 道统映射
@@ -82,3 +83,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is xiangyue-governance?**
+乡约 · 群体自治治理（xiangyue-governance） (xiangyue-governance) — mcp-name: io.github.tanbopiao/xiangyue-governance. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
