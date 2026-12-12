@@ -28,9 +28,10 @@ GOV = Governance(COVENANT, REGISTRY)
 
 
 @mcp.tool()
-def list_rules() -> list:
+def list_rules() -> dict:
     """约规清册：现行约规（只读，由人类层制定）。"""
-    return [{"name": r.name, "description": r.description} for r in COVENANT.rules()]
+    rules = [{"name": r.name, "description": r.description} for r in COVENANT.rules()]
+    return {"rules": rules, "count": len(rules)}
 
 
 @mcp.tool()

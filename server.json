@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/xiangyue-governance",
   "description": "乡约 · 群体自治治理：共享资源上的监督、边界、制裁与裁决（纠察/约籍/罚格/公议，零约规 fail-closed）",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "xiangyue-governance",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": { "type": "stdio" }
     }
   ],

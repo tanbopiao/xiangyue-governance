@@ -212,3 +212,16 @@ class GovernanceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestListRulesResponse(unittest.TestCase):
+    """服务层约规清册：结构化输出（评测线改进候选回流）。"""
+
+    def test_list_rules_structured(self):
+        from xiangyue_mcp_server import list_rules
+        out = list_rules()
+        self.assertIsInstance(out, dict)
+        self.assertIn("rules", out)
+        self.assertIn("count", out)
+        self.assertEqual(out["count"], len(out["rules"]))
+        self.assertTrue(all("name" in r and "description" in r for r in out["rules"]))
