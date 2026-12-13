@@ -1,5 +1,6 @@
 mcp-name: io.github.tanbopiao/xiangyue-governance
 
+[![glama](https://glama.ai/mcp/servers/tanbopiao/xiangyue-governance/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/xiangyue-governance)
 # 乡约 · 群体自治治理（xiangyue-governance）
 
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
