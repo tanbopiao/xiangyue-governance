@@ -3,6 +3,8 @@ mcp-name: io.github.tanbopiao/xiangyue-governance
 [![glama](https://glama.ai/mcp/servers/tanbopiao/xiangyue-governance/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/xiangyue-governance)
 # 乡约 · 群体自治治理（xiangyue-governance）
 
+[![治理工具链](https://img.shields.io/badge/%E6%B2%BB%E7%90%86%E5%B7%A5%E5%85%B7%E9%93%BE-%E5%8D%81%E4%BA%8C%E4%BB%93%E4%B8%BB%E9%93%BE-blue)](https://www.huodouai.com/whitepaper/governance-toolchain-20261230.html)
+
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 共享资源上的智能体群体治理标准件：监督（纠察）、执行边界（约籍）、制裁（罚格）、裁决（公议），四机制齐备方可自治止乱。纯 Python 标准库，零第三方依赖。
 
